@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1352-product-of-the-last-k-numbers) |
 | [2409-count-days-spent-together](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3360-stone-removal-game) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3934-smallest-unique-subarray) |
 ## Newton's Method
@@ -272,4 +275,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3934-smallest-unique-subarray) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
