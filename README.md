@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1882-process-tasks-using-servers) |
 | [2256-minimum-average-difference](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0054-spiral-matrix) |
 | [0068-text-justification](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0068-text-justification) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2295-replace-elements-in-an-array](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2301-match-substring-after-replacement) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3331-find-subtree-sizes-after-changes) |
