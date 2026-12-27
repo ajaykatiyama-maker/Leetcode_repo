@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3360-stone-removal-game) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/ajaykatiyama-maker/Leetcode_repo/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
